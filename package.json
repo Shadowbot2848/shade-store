@@ -1,0 +1,8 @@
+{
+  "name": "shade-store",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Shade Store : boutique Robux / Blox Fruits (Supabase + Vercel)",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" }
+}
