@@ -1,8 +1,4 @@
 {
-  "framework": null,
-  "buildCommand": null,
-  "installCommand": null,
-  "outputDirectory": "public",
   "headers": [{
     "source": "/(.*)",
     "headers": [

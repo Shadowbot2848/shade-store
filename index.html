@@ -196,7 +196,7 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:24px 18px 36px;b
 </header>
 
 <nav id="nav">
-  <a href="#boutique">Boutique</a><a href="#joueur">Joueur</a><a href="#panier">Panier</a><a href="#suivi">Suivi</a><a href="#compte">Compte</a><a href="#aide">Aide</a><a href="#admin" id="nadmin" hidden>Admin</a>
+  <a href="#boutique">Boutique</a><a href="#joueur" id="njoueur">Joueur</a><a href="#panier">Panier</a><a href="#suivi">Suivi</a><a href="#compte">Compte</a><a href="#aide">Aide</a><a href="#admin" id="nadmin" hidden>Admin</a>
 </nav>
 
 <div class="view" id="v-boutique">
@@ -858,6 +858,8 @@ function initSB(){
   }).catch(function(){});
 }
 initSB();
+/* l'onglet Joueur n'apparaît que si le relais Roblox (/api/roblox/user) existe sur l'hébergement */
+fetch("/api/roblox/user?username=ab",{headers:{accept:"application/json"}}).then(function(r){return r.json()}).then(function(j){if(!j||j.error!=="invalid_username")throw 0}).catch(function(){$("njoueur").hidden=true});
 renderGrid();renderCart();renderAcct();route();
 </script>
 </body>
