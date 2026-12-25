@@ -151,7 +151,8 @@ input[type=range]{padding:0;accent-color:var(--ac);border:0;background:none}
 .vbox{border:1px solid var(--ln);border-radius:12px;padding:10px;margin:8px 0;background:var(--s2)}
 .warn{border:1px solid #b88a1b;border-radius:12px;padding:10px;font-size:13px;color:var(--mu);margin:10px 0}
 .ck{display:flex;gap:8px;align-items:flex-start;font-size:13px;color:var(--tx);margin:10px 0}
-a.ghost{display:block;text-align:center;text-decoration:none;flex:1}
+a.ghost{display:block;text-align:center;text-decoration:none;flex:1;color:var(--tx)}
+#shop,#aide-sec,#psearch{scroll-margin-top:76px}
 a.lk{display:block;text-align:center;text-decoration:none;margin:10px 0}
 textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);font:inherit;min-height:60px;resize:vertical}
 input[type=checkbox]{width:auto;margin-top:3px}
@@ -184,6 +185,69 @@ select{width:100%;padding:10px;border-radius:10px;border:1px solid var(--ln);bac
 .ph{display:grid;place-items:center;font:800 32px "JetBrains Mono",monospace}
 .pc{display:flex;gap:12px;align-items:center;margin-bottom:10px}
 #vimg.av{width:48px;height:48px;border-radius:10px;display:block;margin:6px 0}
+
+html{scroll-behavior:smooth}
+body{padding-bottom:calc(104px + env(safe-area-inset-bottom,0px));-webkit-tap-highlight-color:transparent}
+.view.on{animation:vin .28s ease both}
+@keyframes vin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+button:active,a.ghost:active,a.cta:active{transform:scale(.97)}
+.card,.box,.chip,.opt,.vb,.tab,.pt,.ghost,.cta{transition:border-color .2s,background .2s,transform .12s,opacity .2s}
+.bnav{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:30;max-width:520px;margin:0 auto;display:flex;gap:2px;padding:6px;background:color-mix(in srgb,var(--s1) 90%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--ln);border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.bnav a{flex:1;position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 2px;border-radius:16px;color:var(--mu);text-decoration:none;font-size:11.5px;font-weight:600;transition:background .2s,color .2s,transform .15s}
+.bnav a svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.bnav a.on{background:rgba(234,61,50,.14);color:var(--ac)}
+.bnav a:active{transform:scale(.94)}
+#count{position:absolute;top:1px;left:calc(50% + 4px);min-width:17px;height:17px;border-radius:9px;background:var(--ac);color:#fff;font:700 10px Inter,sans-serif;display:grid;place-items:center;padding:0 4px}
+.hero2{padding:20px 14px 6px;max-width:640px;margin:0 auto;text-align:center}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ln);background:var(--s1);border-radius:999px;padding:7px 14px;font:500 11px "JetBrains Mono",monospace;letter-spacing:2px;color:var(--pu);text-transform:uppercase}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--ac);display:inline-block}
+.hero2 h1{font:800 clamp(34px,10vw,54px)/1.03 Inter,system-ui,sans-serif;letter-spacing:-1.5px;margin:16px 0 12px}
+.grad{background:linear-gradient(90deg,#ff6b5b,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero2 p{color:var(--mu);font-size:16px;margin:0 auto 18px}
+.hsearch{display:flex;align-items:center;gap:8px;border:1px solid var(--ln);background:var(--s1);border-radius:16px;padding:5px 5px 5px 14px;margin:0 auto 12px;text-align:left}
+.hsearch input{border:0;background:none;padding:10px 0;flex:1;min-width:0;width:auto}
+.hsearch button{border:0;border-radius:12px;background:var(--s2);padding:10px 14px;font-weight:700}
+.hcta{display:grid;gap:10px;margin:0 auto 14px}
+.hbig{padding:15px;border-radius:16px;font-size:16px;font-weight:800;background:var(--ac);color:#fff;border:0}
+.htwo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hsm{padding:12px;border-radius:14px;border:1px solid var(--ln);background:var(--s1);font-weight:700}
+.hfeat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 auto 14px}
+.hfeat div{background:var(--s1);border:1px solid var(--ln);border-radius:14px;padding:10px 8px;font-size:11.5px;color:var(--mu);line-height:1.3}
+.hfeat b{display:block;color:var(--tx);font-size:12.5px;margin-bottom:2px}
+.sec{max-width:1000px;margin:6px auto 8px;padding:0 14px;font:500 12px "JetBrains Mono",monospace;letter-spacing:3px;text-transform:uppercase;color:var(--mu)}
+.sh{display:flex;align-items:center;gap:8px;margin:16px 0 8px}
+.cn{font:700 12px "JetBrains Mono",monospace;background:var(--s2);border-radius:999px;padding:2px 9px;color:var(--mu)}
+.oc .steps{margin-bottom:0}
+.promo{margin:0 0 12px;padding:12px 14px;border:1px solid var(--ln);background:linear-gradient(135deg,rgba(234,61,50,.12),rgba(167,139,250,.12));border-radius:16px;font-size:13px;color:var(--mu)}
+.promo b{color:var(--ac);font-size:16px;margin-right:8px}
+.promo2{margin-top:6px;color:var(--tx);font-weight:600}
+.pfh{display:flex;align-items:center;gap:14px}
+.avw{width:64px;height:64px;border-radius:16px;background:var(--s2);display:grid;place-items:center;overflow:hidden;font:800 26px "JetBrains Mono",monospace;flex:none;border:1px solid var(--ln)}
+.avw img{width:100%;height:100%;object-fit:cover}
+.pfc .k1{font:500 12px "JetBrains Mono",monospace;letter-spacing:3px;color:var(--ac)}
+.pct{font:800 34px "JetBrains Mono",monospace;margin:6px 0 8px}
+.bar2{height:8px;border-radius:8px;background:var(--s2);overflow:hidden}
+.bar2 i{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,#a78bfa,#e0409a);transition:width .5s ease}
+.cks{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.ck2{border:1px solid var(--ln);border-radius:12px;padding:8px 12px;font-size:13px;color:var(--mu)}
+.ck2.ok{color:var(--ok);border-color:var(--ok);background:rgba(74,222,128,.08)}
+.avc{border:1px solid var(--ln);border-radius:16px;padding:14px;margin:12px 0;background:var(--s1)}
+.avl{color:var(--mu);font-size:14px;margin-bottom:10px}
+.avr{display:flex;align-items:center;gap:12px}
+.avr .av{width:56px;height:56px;border-radius:14px;margin:0}
+.avn{font:700 17px "JetBrains Mono",monospace}
+.avs{color:var(--mu);font-size:14px}
+.avb{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.avb button{flex:1 1 140px;white-space:nowrap;border-radius:999px;padding:10px 12px;font-weight:600;border:1px solid var(--ln);background:var(--bg)}
+.avb button.ok{background:rgba(74,222,128,.14);border-color:rgba(74,222,128,.5);color:var(--ok)}
+.acts{display:grid;gap:8px;margin:12px 0}
+.acts .ghost{text-align:left;padding:13px 14px;border-radius:14px;font-weight:600;display:block;flex:none}
+.brand{color:var(--mu);font-size:13px;margin:20px 0 0}
+.plus{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.plus div{border:1px dashed var(--ln);border-radius:16px;padding:22px 12px;text-align:center;color:var(--mu);font-size:13px}
+.plus b{display:block;font-size:26px;margin-bottom:6px}
+details.box>summary{font-weight:600;cursor:pointer}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.view.on{animation:none}.bar2 i{transition:none}}
 footer{text-align:center;color:var(--mu);font-size:13px;padding:24px 18px 36px;border-top:1px solid var(--ln)}
 </style>
 </head>
@@ -192,20 +256,22 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:24px 18px 36px;b
 <div class="bar">Paiement vérifié · Support WhatsApp</div>
 <header>
   <div class="logo"><svg class="mk" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lgH" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b5b"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="16" fill="#130f1a" stroke="url(#lgH)" stroke-width="2.5"/><path class="" d="M42 18H27a7 7 0 0 0 0 14h10a7 7 0 0 1 0 14H20" pathLength="100" transform="translate(2.5 2.5)" fill="none" stroke="#a78bfa" stroke-opacity=".4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path class="" d="M42 18H27a7 7 0 0 0 0 14h10a7 7 0 0 1 0 14H20" pathLength="100" fill="none" stroke="url(#lgH)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="wm"><b>SHADE</b><em>STORE</em></span></div>
-  <button class="cartbtn" id="open" aria-label="Ouvrir le panier">Panier<b id="count">0</b></button>
 </header>
 
-<nav id="nav">
-  <a href="#boutique">Boutique</a><a href="#joueur" id="njoueur">Joueur</a><a href="#panier">Panier</a><a href="#suivi">Suivi</a><a href="#compte">Compte</a><a href="#aide">Aide</a><a href="#admin" id="nadmin" hidden>Admin</a>
-</nav>
-
 <div class="view" id="v-boutique">
-<section class="hero">
-  <h1>Robux et fruits Blox Fruits, livrés vite.</h1>
-  <p>Choisissez un pack ou un fruit, ajoutez-le au panier et envoyez votre commande avec votre pseudo Roblox.</p>
+<section class="hero2">
+  <div class="pill"><i></i>Robux · Blox Fruits · Gamepasses</div>
+  <h1>Votre arsenal <span class="grad">Roblox</span>, sans détour.</h1>
+  <p>Robux, fruits physiques, fruits permanents et gamepasses. Commandez en quelques secondes, payez par Orange Money ou Wave, suivez chaque étape.</p>
+  <div class="hsearch"><span aria-hidden="true">🔎</span><input id="hq" placeholder="Dragon, 1000 Robux…" aria-label="Rechercher un produit" autocomplete="off"><button id="hgo">Voir</button></div>
+  <div class="hcta">
+    <button class="hbig" id="h-robux">Acheter des Robux</button>
+    <div class="htwo"><button class="hsm" id="h-fruits">Blox Fruits</button><button class="hsm" id="h-track">Suivre ma commande</button></div>
+  </div>
+  <div class="hfeat"><div><b>Mobile money</b>Orange Money ou Wave</div><div><b>Suivi</b>Chaque étape en direct</div><div><b>Rapide</b>Livraison après paiement</div></div>
 </section>
-<div class="promo" id="promo"></div>
-<div class="tabs" role="tablist">
+<div class="sec">Catalogue</div>
+<div class="tabs" id="shop" role="tablist">
   <button class="tab" role="tab" id="t-robux" aria-selected="true">Robux</button>
   <button class="tab" role="tab" id="t-fruits" aria-selected="false">Blox Fruits</button>
 </div>
@@ -259,12 +325,11 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:24px 18px 36px;b
     <label for="user" style="margin-top:8px">Pseudo Roblox</label>
     <input id="user" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="ex. Kashimo_X1">
     <div class="err" id="uerr"></div>
-    <div class="vbox" id="vbox" hidden>
-      <b>Vérifiez le compte qui reçoit la commande</b>
-      <img id="vimg" class="av" hidden alt="">
-      <div class="price" id="vname" style="margin:6px 0"></div>
-      <div class="opts" style="margin:0"><button class="opt" id="vyes">C’est bien moi</button><button class="opt" id="vno">Ce n’est pas moi</button></div>
-      <div class="pts" id="vst"></div>
+    <div class="avc" id="vbox" hidden>
+      <div class="avl">Avatar Roblox de ce pseudo</div>
+      <div class="avr"><img id="vimg" class="av" hidden alt=""><div><div class="avn" id="vname"></div><div class="avs" id="vsub"></div></div></div>
+      <div class="avb"><button class="ok" id="vyes">✓ C’est bien moi</button><button id="vno">✕ Ce n’est pas moi</button></div>
+      <div class="pts" id="vst" style="margin-top:8px"></div>
     </div>
     <label for="note" style="margin-top:8px">Informations utiles à la livraison (facultatif)</label>
     <textarea id="note" placeholder="Ex. nom du serveur, moment de disponibilité…"></textarea>
@@ -284,35 +349,31 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:24px 18px 36px;b
   </div>
 </main></div>
 
-<div class="view" id="v-joueur"><main>
-  <h2 class="v">Rechercher un joueur Roblox</h2>
-  <div class="box"><label for="pq">Pseudo Roblox</label>
-    <input id="pq" placeholder="Entrer un pseudo Roblox" autocomplete="off" autocapitalize="off" spellcheck="false">
-    <button class="cta" id="pgo" style="width:100%;margin-top:8px">Rechercher</button></div>
-  <div id="pres"></div>
-</main></div>
-
 <div class="view" id="v-suivi"><main>
-  <h2 class="v">Suivi de commande</h2>
+  <h2 class="v">Suivi</h2>
   <div class="box">
-    <label for="oid">Numéro de commande</label>
-    <input id="oid" placeholder="SH-12345">
-    <button class="cta" id="find" style="margin-top:8px">Suivre ma commande</button>
+    <label for="oid">Suivre une commande par son numéro</label>
+    <input id="oid" placeholder="SH-AB12CD">
+    <button class="cta" id="find" style="margin-top:8px;width:100%">Suivre ma commande</button>
     <div id="res"></div>
   </div>
-  <div class="box" id="uupd">
-    <h3>Code de mise à jour</h3>
-    <p class="tag" style="margin:6px 0 8px">Collez le code reçu de la boutique pour mettre à jour l’état de votre commande.</p>
+  <h3 class="sh">En cours <span class="cn" id="cur-n">0</span></h3>
+  <div id="cur"></div>
+  <h3 class="sh">Historique <span class="cn" id="hist-n">0</span></h3>
+  <p class="tag" style="margin-bottom:8px">Les commandes livrées ou annulées sont classées ici.</p>
+  <div id="hist"></div>
+  <details class="box" id="uupd" style="margin-top:14px">
+    <summary>J’ai un code de mise à jour</summary>
+    <p class="tag" style="margin:8px 0">Collez le code reçu de la boutique pour mettre à jour l’état de votre commande.</p>
     <input id="ucode" autocomplete="off" placeholder="SH-12345-2-ABC123">
     <button class="cta" id="uapply" style="width:100%;margin-top:8px">Appliquer</button>
     <div class="tag" id="umsg" style="margin-top:6px"></div>
-  </div>
-  <h3>Mes commandes sur cet appareil</h3>
-  <div id="mine"></div>
+  </details>
 </main></div>
 
 <div class="view" id="v-compte"><main>
   <h2 class="v">Mon compte</h2>
+  <div class="promo" id="promo"></div>
   <div id="acc-out">
     <div class="box">
       <h3>Créer un compte / Se connecter</h3>
@@ -331,21 +392,82 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:24px 18px 36px;b
       </div>
     </div>
   </div>
-  <div id="acc-in" hidden><div class="box">
-    <h3>Compte vérifié ✓</h3>
-    <p id="ainfo" style="margin:6px 0"></p>
-    <p class="tag" id="aperk"></p>
-    <button class="ghost" id="aout" style="margin-top:10px">Se déconnecter</button>
-  </div></div>
+  <div id="acc-in" hidden>
+    <div class="box pfh"><div class="avw" id="pf-hav">S</div>
+      <div><div class="price" id="pf-hname">Mon compte</div><div class="tag" id="ainfo"></div><span class="badge good">Compte vérifié ✓</span></div></div>
+    <div class="box pfc">
+      <div class="k1" id="pf-state">PROFIL À COMPLÉTER</div>
+      <p class="tag" id="pf-msg" style="margin-top:6px"></p>
+      <div class="pct" id="pf-pct">0 %</div>
+      <div class="bar2"><i id="pf-bar"></i></div>
+      <div class="cks"><span class="ck2" id="pf-c1">Nom affiché</span><span class="ck2" id="pf-c3">Photo de profil</span><span class="ck2" id="pf-c2">Pseudo Roblox</span></div>
+    </div>
+    <div class="box">
+      <label for="pf-name">Nom affiché</label>
+      <input id="pf-name" maxlength="60" autocomplete="nickname" placeholder="Votre prénom ou surnom">
+      <label for="pf-user" style="margin-top:10px">Pseudo Roblox</label>
+      <input id="pf-user" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="ex. Kashimo_X1">
+      <div class="err" id="pf-err"></div>
+      <div class="avc" id="pavc" hidden>
+        <div class="avl">Avatar Roblox de ce pseudo</div>
+        <div class="avr"><img id="pavimg" class="av" hidden alt=""><div><div class="avn" id="pavname"></div><div class="avs" id="pavsub"></div></div></div>
+        <div class="avb" id="pavb"><button class="ok" id="pyes">✓ C’est bien moi</button><button id="pno">✕ Ce n’est pas moi</button></div>
+        <div class="pts" id="pst" style="margin-top:8px"></div>
+      </div>
+      <button class="cta" id="pf-save" style="margin-top:6px">Enregistrer</button>
+      <div class="pts" id="pf-ok" style="margin-top:6px"></div>
+      <p class="tag" style="margin-top:12px">Ce nom remplace partout votre nom de connexion : profil et prochaines commandes. Votre e-mail de connexion ne change pas.</p>
+      <p class="tag" style="margin-top:8px">Le pseudo Roblox pré-remplit vos commandes : vous pourrez toujours le corriger au moment de payer.</p>
+      <p class="tag" id="aperk" style="margin-top:8px"></p>
+      <p class="tag" style="margin-top:8px">E-mail de connexion : <span id="pf-mail"></span></p>
+      <p class="tag" id="pf-since" style="margin-top:4px"></p>
+    </div>
+    <div class="acts">
+      <a class="ghost" href="#suivi">📦 Mes commandes</a>
+      <a class="ghost" href="#aide">🛟 Assistance</a>
+      <a class="ghost" href="#boutique">♡ Continuer mes achats</a>
+      <a class="ghost" id="nadmin" href="#admin" hidden>🛠 Administration</a>
+      <button class="ghost" id="aout" style="text-align:left;padding:13px 14px;border-radius:14px;font-weight:600">⎋ Fermer ma session sur cet appareil</button>
+    </div>
+  </div>
+  <div class="box" id="psearch">
+    <h3>Rechercher un joueur Roblox</h3>
+    <label for="pq" style="margin-top:8px">Pseudo Roblox</label>
+    <input id="pq" placeholder="Entrer un pseudo Roblox" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <button class="cta" id="pgo" style="width:100%;margin-top:8px">Rechercher</button>
+    <div id="pres" style="margin-top:10px"></div>
+  </div>
+  <div id="aide-sec">
+    <h3 class="sh">Aide</h3>
+    <div class="trust"><div><b>Livraison rapide</b>Suivi de commande inclus</div><div><b>Support</b>Réponse rapide</div></div>
+    <div class="opts"><a class="ghost" href="https://wa.me/22605270325" target="_blank" rel="noopener">WhatsApp<br>+226 05 27 03 25</a><a class="ghost" href="https://m.me/61593232497058" target="_blank" rel="noopener">Messenger<br>Nous écrire</a></div>
+    <details><summary>Comment commander ?</summary><p>Ajoutez des produits au panier, renseignez votre pseudo Roblox, choisissez Orange Money ou Wave, puis envoyez votre commande sur WhatsApp ou Messenger. Vous recevez un numéro de suivi.</p></details>
+  <details><summary>Ai-je besoin de mon mot de passe Roblox ?</summary><p>Non. Ne communiquez jamais votre mot de passe, ni à Shade Store ni à personne d’autre.</p></details>
+  <details><summary>Pourquoi créer un compte ?</summary><p>Un compte vérifié (e-mail ou téléphone) donne accès à des avantages réservés aux membres. Vous pouvez aussi commander sans compte.</p></details>
+  <details><summary>Comment vérifier mon compte ?</summary><p>Dans l’onglet Compte, entrez votre e-mail ou votre téléphone (avec l’indicatif), puis saisissez le code de vérification reçu.</p></details>
+  
+  <p class="note">Le paiement se fait dans la conversation WhatsApp ou Messenger, avec Orange Money ou Wave.</p>
+  </div>
+  <p class="brand" id="build">Version du site : 25/12/2026 · build beeb6386</p>
+  <p class="brand">Shade Store · Boutique indépendante dédiée à Roblox et Blox Fruits. Shade Store n’est affilié ni à Roblox Corporation ni à Gamefam.</p>
+</main></div>
+
+<div class="view" id="v-plus"><main>
+  <h2 class="v">Plus</h2>
+  <p class="tag" style="margin-bottom:12px">De nouvelles rubriques arrivent bientôt dans cet espace.</p>
+  <div class="plus"><div><b>⬚</b>Bientôt disponible</div><div><b>⬚</b>Bientôt disponible</div><div><b>⬚</b>Bientôt disponible</div><div><b>⬚</b>Bientôt disponible</div></div>
+<p class="brand">Version du site : 25/12/2026 · build beeb6386</p>
 </main></div>
 
 <div class="view" id="v-admin"><main>
   <h2 class="v">Administration</h2>
   <p class="tag" style="margin-bottom:12px">Espace réservé au propriétaire du site.</p>
-  <div class="box" id="adm-live" hidden>
-    <div class="hd2"><h3>Commandes</h3><button class="ghost sm" id="adm-r">Actualiser</button></div>
-    <select id="adm-f" aria-label="Filtrer par état"><option value="">Tous les états</option><option value="received">Commande reçue</option><option value="payment_verified">Paiement vérifié</option><option value="delivering">Livraison en cours</option><option value="delivered">Livré</option><option value="cancelled">Annulée</option></select>
-    <div id="adm-list" style="margin-top:10px"></div>
+  <div id="adm-live" hidden>
+    <div class="hd2"><h3 class="sh" style="margin:0">En cours <span class="cn" id="adm-cur-n">0</span></h3><button class="ghost sm" id="adm-r">Actualiser</button></div>
+    <div id="adm-cur" style="margin-top:8px"></div>
+    <h3 class="sh">Historique <span class="cn" id="adm-hist-n">0</span></h3>
+    <p class="tag" style="margin-bottom:8px">Commandes livrées ou annulées.</p>
+    <div id="adm-hist"></div>
   </div>
   <div class="box" id="adm-old1">
     <h3>Valider un compte client</h3>
@@ -367,19 +489,13 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:24px 18px 36px;b
   </div>
 </main></div>
 
-<div class="view" id="v-aide"><main>
-  <h2 class="v">Aide</h2>
-  <div class="trust"><div><b>Livraison rapide</b>Suivi de commande inclus</div><div><b>Support</b>Réponse rapide</div></div>
-  <div class="opts"><a class="ghost" href="https://wa.me/22605270325" target="_blank" rel="noopener">WhatsApp<br>+226 05 27 03 25</a><a class="ghost" href="https://m.me/61593232497058" target="_blank" rel="noopener">Messenger<br>Nous écrire</a></div>
-  <details><summary>Comment commander ?</summary><p>Ajoutez des produits au panier, renseignez votre pseudo Roblox, choisissez Orange Money ou Wave, puis envoyez votre commande sur WhatsApp ou Messenger. Vous recevez un numéro de suivi.</p></details>
-  <details><summary>Ai-je besoin de mon mot de passe Roblox ?</summary><p>Non. Ne communiquez jamais votre mot de passe, ni à Shade Store ni à personne d’autre.</p></details>
-  <details><summary>Pourquoi créer un compte ?</summary><p>Un compte vérifié (e-mail ou téléphone) donne accès à des avantages réservés aux membres. Vous pouvez aussi commander sans compte.</p></details>
-  <details><summary>Comment vérifier mon compte ?</summary><p>Dans l’onglet Compte, entrez votre e-mail ou téléphone et envoyez la demande sur WhatsApp ou Messenger. La boutique vous répond avec un code de validation à saisir.</p></details>
-  
-  <p class="note">Le paiement se fait dans la conversation WhatsApp ou Messenger, avec Orange Money ou Wave.</p>
-</main></div>
-
-<footer>Shade Store</footer>
+<div class="bnav" id="bnav" role="navigation" aria-label="Navigation principale">
+  <a href="#boutique"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Boutique</a>
+  <a href="#panier"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg><b id="count" hidden>0</b>Panier</a>
+  <a href="#suivi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l5-5"/></svg>Suivi</a>
+  <a href="#plus"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>Plus</a>
+  <a href="#compte"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>Compte</a>
+</div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.8/dist/umd/supabase.js"></script>
 <script>
@@ -493,7 +609,7 @@ function renderCart(){
     var x=find(id),q=cart[id],i=info(id);n+=q;
     return '<div class="ci"><div class="th">'+i.t+'</div><div class="cm"><b>'+x.n+'</b><small>'+i.k+'</small><small>'+(x.p?eur(x.p):"Gratuit")+' × '+q+'</small></div><div class="cr"><b>'+eur(x.p*q)+'</b><div class="qty"><button data-m="'+id+'" aria-label="Retirer">−</button><span>'+q+'</span><button data-p="'+id+'" aria-label="Ajouter">+</button></div><button class="trash" data-del="'+id+'" aria-label="Supprimer">🗑</button></div></div>';
   }).join(""):'<p class="tag">Votre panier est vide. Ajoutez des Robux, des fruits ou des gamepasses depuis la boutique.</p>';
-  $("count").textContent=n;
+  $("count").textContent=n;$("count").hidden=!n;
   var t=calc(),ac=getAcct();
   var h='<div class="sub"><span>Sous-total</span><span>'+eur(t.sub)+'</span></div>';
   if(t.d)h+='<div class="sub ok"><span>Remise membre −10 % (fruits ≥ 3 000 FCFA)</span><span>−'+eur(t.d)+'</span></div>';
@@ -509,20 +625,50 @@ function showOrder(o){
   return '<p><b>'+esc(o.id)+'</b> pour '+esc(o.user)+' · '+esc(o.total)+'</p><div class="tag">'+esc(o.lines)+'</div>'+
   '<div class="steps">'+STEPS.map(function(s,i){return '<span class="'+(i<=(ST[o.id]!=null?ST[o.id]:o.st)?"on":"")+'">'+s+'</span>'}).join("")+'</div>';
 }
+var DONE_ST={delivered:1,cancelled:1};
+function stKey(st){return typeof st==="number"?(["received","payment_verified","delivering","delivered"][st]||"received"):st}
+function ordCard(o){
+  var cls=o.status==="delivered"?"good":o.status==="cancelled"?"bad":"warn";
+  return '<div class="box oc"><div class="hd2"><b>'+esc(o.code)+'</b><span class="badge '+cls+'">'+esc(ST_LBL[o.status]||"")+'</span></div><div class="tag">'+esc(o.items)+'</div><div class="price" style="font-size:15px;margin:4px 0 8px">'+esc(o.total)+'</div>'+stepsHtml(o.status)+'</div>';
+}
+function paintOrders(list){
+  var cur=list.filter(function(o){return !DONE_ST[o.status]}),his=list.filter(function(o){return DONE_ST[o.status]});
+  $("cur").innerHTML=cur.length?cur.map(ordCard).join(""):'<p class="tag">Aucune commande en cours.</p>';
+  $("hist").innerHTML=his.length?his.map(ordCard).join(""):'<p class="tag">Aucune commande dans l’historique pour le moment.</p>';
+  $("cur-n").textContent=cur.length;$("hist-n").textContent=his.length;
+}
+function localOrders(){return ORD.map(function(o){return {code:o.id,total:o.total,items:o.lines,status:stKey(ST[o.id]!=null?ST[o.id]:o.st)}})}
 function renderMine(){
-  $("mine").innerHTML=ORD.length?ORD.map(function(o){return '<div class="box">'+showOrder(o)+'</div>'}).join(""):'<p class="tag">Aucune commande pour le moment.</p>';
+  if(SB&&SESS){
+    SB.from("orders").select("code,status,total,order_items(name,qty)").eq("user_id",SESS.id).order("created_at",{ascending:false}).limit(60).then(function(r){
+      if(r.error||!r.data){paintOrders(localOrders());return}
+      paintOrders(r.data.map(function(o){return {code:o.code,total:eur(o.total),items:o.order_items.map(function(i){return i.qty+" × "+i.name}).join(", "),status:o.status}}));
+    });
+    return;
+  }
+  var base=localOrders();paintOrders(base);
+  if(!SB)return;
+  Promise.all(ORD.map(function(o){return o.srv?SB.rpc("track_order",{p_code:o.id}).then(function(r){return r.data||null},function(){return null}):Promise.resolve(null)})).then(function(res){
+    paintOrders(base.map(function(o,i){return res[i]?{code:o.code,total:o.total,items:o.items,status:res[i].status}:o}));
+  });
 }
 
 /* navigation */
+var lastH="";
 function route(){
-  var h=(location.hash||"#boutique").slice(1);
+  var h=(location.hash||"#boutique").slice(1),anchor=null;
+  if(h==="aide"||h==="joueur"){anchor=h==="aide"?"aide-sec":"psearch";h="compte"}
   if(!document.getElementById("v-"+h)||(h==="admin"&&!ADMIN))h="boutique";
   [].forEach.call(document.querySelectorAll(".view"),function(v){v.classList.toggle("on",v.id==="v-"+h)});
-  [].forEach.call(document.querySelectorAll("nav a"),function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+h)});
+  var act=h==="admin"?"compte":h;
+  [].forEach.call(document.querySelectorAll(".bnav a"),function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+act)});
   if(h==="suivi")renderMine();
   if(h==="panier")renderCart();
   if(h==="compte")renderAcct();
   if(h==="admin"&&SB&&ADMIN)loadAdmin();
+  if(anchor)setTimeout(function(){var el=$(anchor);if(el)el.scrollIntoView({behavior:"smooth"})},60);
+  else if(lastH!==h)window.scrollTo(0,0);
+  lastH=h;
 }
 window.addEventListener("hashchange",route);
 
@@ -555,13 +701,12 @@ $("items").addEventListener("click",function(e){
   renderCart();
 });
 $("clr").onclick=function(){cart={};renderCart()};
-$("open").onclick=function(){location.hash="#panier"};
 $("user").oninput=function(){
   var u=this.value.trim(),v=okUser(u);uconf=false;
   $("uerr").textContent=u&&!v?"Pseudo invalide : 3 à 20 caractères, lettres, chiffres et un seul « _ » au milieu.":"";
-  $("vbox").hidden=!v;$("vname").textContent=u;$("vst").textContent="";ufound=null;$("vimg").hidden=true;clearTimeout(lt);if(v)lt=setTimeout(function(){lookupCart(u)},600);renderCart();
+  $("vbox").hidden=!v;$("vbox").querySelector(".avb").hidden=false;$("vname").textContent=u;$("vsub").textContent="";$("vst").textContent="";ufound=null;$("vimg").hidden=true;clearTimeout(lt);if(v)lt=setTimeout(function(){lookupCart(u)},600);renderCart();
 };
-$("vyes").onclick=function(){uconf=true;$("vst").textContent="✓ Pseudo confirmé"};
+$("vyes").onclick=function(){uconf=true;$("vbox").querySelector(".avb").hidden=true;$("vst").textContent="✓ Avatar confirmé : c’est bien votre compte."};
 $("vno").onclick=function(){uconf=false;$("user").value="";$("vbox").hidden=true;$("user").focus();renderCart()};
 $("pay").addEventListener("click",function(e){var v=e.target.getAttribute("data-pay");if(!v)return;pay=v;pick(this,e.target)});
 $("chan").addEventListener("click",function(e){var v=e.target.getAttribute("data-ch");if(!v)return;chan=v;pick(this,e.target)});
@@ -594,14 +739,17 @@ $("send").onclick=function(){
   cart={};renderCart();$("done").scrollIntoView({behavior:"smooth"});
 };
 function renderPromo(){
-  $("promo").innerHTML=getAcct()?'<b>−10 %</b>toutes les 5 commandes validées · fruits à partir de 3 000 FCFA (réservé aux membres)':'<b>Compte</b>Créez un compte vérifié pour débloquer des avantages membres · <a href="#compte">Créer mon compte</a>';
+  var a=getAcct(),el=$("promo");
+  if(!a){el.innerHTML='<b>Compte</b>Créez un compte vérifié pour débloquer des avantages membres.';return}
+  var v=vcount(a),every=(MEM&&MEM.every)||5,rest=every-1-(v%every);
+  el.innerHTML='<b>−10 %</b>toutes les 5 commandes validées · fruits à partir de 3 000 FCFA<div class="promo2">'+(rest===0?'🎉 Votre prochaine commande en bénéficie !':'Encore '+rest+' commande'+(rest>1?'s':'')+' validée'+(rest>1?'s':'')+' avant votre prochaine remise.')+'</div>';
 }
 function renderAcct(){
   var a=getAcct();$("acc-out").hidden=!!a;$("acc-in").hidden=!a;
   if(a){var n=vcount(a);
     $("ainfo").textContent=a.c;
     $("aperk").textContent="Avantage membre : −10 % toutes les 5 commandes validées (fruits à partir de 3 000 FCFA). Commandes validées avec ce compte : "+n+".";}
-  renderPromo();
+  renderPromo();if(a)paintProfile();
 }
 var pendC=null;
 $("areq").onclick=function(){
@@ -661,7 +809,7 @@ function attr(t){return String(t).replace(/"/g,"&quot;")}
 function lookupCart(u){
   api("/api/roblox/user?username="+encodeURIComponent(u)).then(function(r){
     if($("user").value.trim()!==u)return;
-    if(r.ok){ufound=true;$("vname").textContent=r.j.displayName+" (@"+r.j.name+")";if(r.j.avatarUrl&&/^https:\/\//.test(r.j.avatarUrl)){$("vimg").src=r.j.avatarUrl;$("vimg").hidden=false}}
+    if(r.ok){ufound=true;$("vname").textContent=r.j.displayName;$("vsub").textContent="@"+r.j.name;if(r.j.avatarUrl&&/^https:\/\//.test(r.j.avatarUrl)){$("vimg").src=r.j.avatarUrl;$("vimg").hidden=false}}
     else if(r.s===404){ufound=false;$("uerr").textContent="Joueur Roblox introuvable.";$("vbox").hidden=true}
   }).catch(function(){});
 }
@@ -717,7 +865,7 @@ function loadPrices(){
 function setSess(s){
   SESS=s&&s.user?{id:s.user.id,contact:s.user.email||(s.user.phone?"+"+String(s.user.phone).replace(/^\+/,""):"")}:null;
   MEM=null;ADMIN=false;$("nadmin").hidden=true;
-  var done=function(){renderAcct();renderCart();if(location.hash==="#suivi")renderMine();route()};
+  var done=function(){renderAcct();renderCart();if(location.hash==="#suivi")renderMine();route();loadProfile()};
   if(!SESS){done();return}
   SB.rpc("my_discount_status").then(function(r){if(!r.error)MEM=r.data})
     .then(function(){return SB.rpc("is_admin")})
@@ -800,45 +948,30 @@ $("find").onclick=function(){
     o.innerHTML=t?'<p><b>'+esc(t.code)+'</b> · '+esc(eur(t.total))+'</p><div class="tag">'+esc(t.items.map(function(i){return i.qty+" × "+i.name}).join(", "))+'</div>'+stepsHtml(t.status)+'<div class="tag">Mis à jour le '+esc(fT(t.updated_at))+'</div>':'<p class="err">Commande introuvable. Vérifiez le numéro.</p>';
   });
 };
-var oldMine=renderMine;
-renderMine=function(){
-  if(!SB)return oldMine();
-  if(SESS){
-    SB.from("orders").select("code,status,total,order_items(name,qty)").order("created_at",{ascending:false}).limit(30).then(function(r){
-      if(r.error||!r.data){oldMine();return}
-      $("mine").innerHTML=r.data.length?r.data.map(function(o){return '<div class="box"><p><b>'+esc(o.code)+'</b> · '+esc(eur(o.total))+'</p><div class="tag">'+esc(o.order_items.map(function(i){return i.qty+" × "+i.name}).join(", "))+'</div>'+stepsHtml(o.status)+'</div>'}).join(""):'<p class="tag">Aucune commande pour le moment.</p>';
-    });
-    return;
-  }
-  var list=ORD.slice(0,10);
-  Promise.all(list.map(function(o){return o.srv?SB.rpc("track_order",{p_code:o.id}).then(function(r){return r.data||null},function(){return null}):Promise.resolve(null)})).then(function(res){
-    $("mine").innerHTML=list.length?list.map(function(o,i){
-      var t=res[i];return '<div class="box">'+(t?'<p><b>'+esc(o.id)+'</b> pour '+esc(o.user)+' · '+esc(o.total)+'</p><div class="tag">'+esc(o.lines)+'</div>'+stepsHtml(t.status):showOrder(o))+'</div>';
-    }).join(""):'<p class="tag">Aucune commande pour le moment.</p>';
-  });
-};
 /* administration : liste des commandes et changement d'état (réservé aux admins, contrôlé par Supabase) */
+function admCard(o){
+  var opts=Object.keys(ST_LBL);
+  return '<div class="box"><div class="hd2"><b>'+esc(o.code)+'</b><span class="tag">'+esc(fT(o.created_at))+'</span></div>'+
+    '<div class="tag">@'+esc(o.roblox_username)+(o.customer_name?' · '+esc(o.customer_name):'')+(o.member_contact?' · '+esc(o.member_contact):' · invité')+'</div>'+
+    '<div class="tag">'+esc(o.order_items.map(function(i){return i.qty+" × "+i.name+(i.variant?" ("+(i.variant==="physical"?"Physique":"Permanent")+")":"")}).join(", "))+'</div>'+
+    '<div class="tag">'+PAYL[o.payment_method]+' · '+(o.contact_channel==="whatsapp"?"WhatsApp":"Messenger")+(o.discount?' · remise '+esc(eur(o.discount)):'')+'</div>'+
+    '<div class="price">'+esc(eur(o.total))+'</div>'+
+    '<select data-ost="'+attr(o.id)+'">'+opts.map(function(k){return '<option value="'+k+'"'+(k===o.status?' selected':'')+'>'+ST_LBL[k]+'</option>'}).join("")+'</select>'+
+    '<button class="cta" style="width:100%;margin-top:8px" data-oup="'+attr(o.id)+'">Mettre à jour</button></div>';
+}
 function loadAdmin(){
   if(!SB||!ADMIN)return;
   $("adm-live").hidden=false;
-  var st=$("adm-f").value,q=SB.from("orders").select("id,code,created_at,roblox_username,customer_name,member_contact,payment_method,contact_channel,total,discount,status,order_items(name,variant,qty)");
-  if(st)q=q.eq("status",st);
-  q.order("created_at",{ascending:false}).limit(100).then(function(r){
-    if(r.error){$("adm-list").innerHTML='<p class="err">Lecture impossible : '+esc(r.error.message)+'</p>';return}
-    var opts=Object.keys(ST_LBL);
-    $("adm-list").innerHTML=r.data.length?r.data.map(function(o){
-      return '<div class="box"><div class="hd2"><b>'+esc(o.code)+'</b><span class="tag">'+esc(fT(o.created_at))+'</span></div>'+
-        '<div class="tag">@'+esc(o.roblox_username)+(o.customer_name?' · '+esc(o.customer_name):'')+(o.member_contact?' · '+esc(o.member_contact):' · invité')+'</div>'+
-        '<div class="tag">'+esc(o.order_items.map(function(i){return i.qty+" × "+i.name+(i.variant?" ("+(i.variant==="physical"?"Physique":"Permanent")+")":"")}).join(", "))+'</div>'+
-        '<div class="tag">'+PAYL[o.payment_method]+' · '+(o.contact_channel==="whatsapp"?"WhatsApp":"Messenger")+(o.discount?' · remise '+esc(eur(o.discount)):'')+'</div>'+
-        '<div class="price">'+esc(eur(o.total))+'</div>'+
-        '<select data-ost="'+attr(o.id)+'">'+opts.map(function(k){return '<option value="'+k+'"'+(k===o.status?' selected':'')+'>'+ST_LBL[k]+'</option>'}).join("")+'</select>'+
-        '<button class="cta" style="width:100%;margin-top:8px" data-oup="'+attr(o.id)+'">Mettre à jour</button></div>';
-    }).join(""):'<p class="tag">Aucune commande.</p>';
+  SB.from("orders").select("id,code,created_at,roblox_username,customer_name,member_contact,payment_method,contact_channel,total,discount,status,order_items(name,variant,qty)").order("created_at",{ascending:false}).limit(200).then(function(r){
+    if(r.error){$("adm-cur").innerHTML='<p class="err">Lecture impossible : '+esc(r.error.message)+'</p>';return}
+    var cur=r.data.filter(function(o){return !DONE_ST[o.status]}),his=r.data.filter(function(o){return DONE_ST[o.status]});
+    $("adm-cur").innerHTML=cur.length?cur.map(admCard).join(""):'<p class="tag">Aucune commande en cours.</p>';
+    $("adm-hist").innerHTML=his.length?his.map(admCard).join(""):'<p class="tag">L’historique est vide.</p>';
+    $("adm-cur-n").textContent=cur.length;$("adm-hist-n").textContent=his.length;
   });
 }
-$("adm-r").onclick=loadAdmin;$("adm-f").onchange=loadAdmin;
-$("adm-list").addEventListener("click",function(e){
+$("adm-r").onclick=loadAdmin;
+$("adm-live").addEventListener("click",function(e){
   var id=e.target.getAttribute("data-oup");if(!id)return;
   var sel=this.querySelector('select[data-ost="'+id+'"]'),b=e.target;b.disabled=true;
   SB.rpc("admin_set_order_status",{p_order_id:id,p_status:sel.value}).then(function(r){
@@ -859,8 +992,101 @@ function initSB(){
 }
 initSB();
 /* l'onglet Joueur n'apparaît que si le relais Roblox (/api/roblox/user) existe sur l'hébergement */
-fetch("/api/roblox/user?username=ab",{headers:{accept:"application/json"}}).then(function(r){return r.json()}).then(function(j){if(!j||j.error!=="invalid_username")throw 0}).catch(function(){$("njoueur").hidden=true});
-renderGrid();renderCart();renderAcct();route();
+fetch("/api/roblox/user?username=ab",{headers:{accept:"application/json"}}).then(function(r){return r.json()}).then(function(j){if(!j||j.error!=="invalid_username")throw 0}).catch(function(){$("psearch").hidden=true});
+/* profil du client : nom affiché, pseudo Roblox confirmé par son avatar */
+var PROF={name:"",roblox:"",created:null,avatar:null},pfConf=false,pfLT=null;
+function paintProfile(){
+  var a=getAcct();if(!a)return;
+  var name=PROF.name||a.c.split("@")[0];
+  $("pf-hav").innerHTML=PROF.avatar?'<img src="'+attr(PROF.avatar)+'" alt="">':esc((name||"S").charAt(0).toUpperCase());
+  $("pf-hname").textContent=name;$("pf-mail").textContent=a.c;
+  $("pf-since").textContent=PROF.created?"Membre depuis le "+new Date(PROF.created).toLocaleDateString("fr-FR"):"";
+  if(document.activeElement!==$("pf-name"))$("pf-name").value=PROF.name;
+  if(document.activeElement!==$("pf-user"))$("pf-user").value=PROF.roblox;
+  var d=[!!PROF.name,!!PROF.roblox,!!PROF.avatar],n=d[0]+d[1]+d[2],pc=Math.round(n/3*100);
+  $("pf-state").textContent=pc===100?"PROFIL COMPLET":"PROFIL À COMPLÉTER";
+  $("pf-msg").textContent=pc===100?"Tout est rempli : la boutique vous reconnaît partout.":"Ajoutez votre nom affiché et votre pseudo Roblox pour commander plus vite.";
+  $("pf-pct").textContent=pc+" %";$("pf-bar").style.width=pc+"%";
+  [["pf-c1","Nom affiché",d[0]],["pf-c2","Pseudo Roblox",d[1]],["pf-c3","Photo de profil",d[2]]].forEach(function(c){var e=$(c[0]);e.textContent=(c[2]?"✓ ":"")+c[1];e.className="ck2"+(c[2]?" ok":"")});
+}
+function fetchAvatar(){
+  if(!PROF.roblox)return;
+  var u=PROF.roblox;
+  api("/api/roblox/user?username="+encodeURIComponent(u)).then(function(r){if(r.ok&&PROF.roblox===u){PROF.avatar=r.j.avatarUrl||null;paintProfile()}}).catch(function(){});
+}
+function prefillOrder(){
+  if(!PROF.roblox||$("user").value.trim())return;
+  $("user").value=PROF.roblox;$("user").oninput();uconf=true;$("vbox").querySelector(".avb").hidden=true;$("vst").textContent="✓ Pseudo confirmé (profil)";
+}
+function loadProfile(){
+  if(SB){
+    if(!SESS){PROF={name:"",roblox:"",created:null,avatar:null};pfConf=false;return}
+    SB.from("profiles").select("display_name,roblox_username,created_at").eq("id",SESS.id).limit(1).then(function(r){
+      var d=r.data&&r.data[0];if(!d)return;
+      PROF={name:d.display_name||"",roblox:d.roblox_username||"",created:d.created_at,avatar:null};
+      pfConf=!!PROF.roblox;paintProfile();fetchAvatar();prefillOrder();
+    });
+    return;
+  }
+  var a=getAcct();if(!a)return;
+  try{var p=JSON.parse(localStorage.getItem("shade_profile")||"null");if(p&&p.c===a.c)PROF={name:p.name||"",roblox:p.roblox||"",created:p.created||null,avatar:null}}catch(e){}
+  pfConf=!!PROF.roblox;paintProfile();fetchAvatar();prefillOrder();
+}
+function showPav(j){
+  $("pavc").hidden=false;$("pavb").hidden=false;$("pst").textContent="";
+  $("pavname").textContent=j.displayName;$("pavsub").textContent="@"+j.name;
+  if(j.avatarUrl&&/^https:\/\//.test(j.avatarUrl)){$("pavimg").src=j.avatarUrl;$("pavimg").hidden=false}else $("pavimg").hidden=true;
+}
+$("pf-user").oninput=function(){
+  var u=this.value.trim(),e=$("pf-err");pfConf=false;clearTimeout(pfLT);$("pavc").hidden=true;e.textContent="";$("pf-ok").textContent="";
+  if(!u)return;
+  if(!okUser(u)){e.textContent="Pseudo invalide : 3 à 20 caractères, lettres, chiffres et un seul « _ » au milieu.";return}
+  if(PROF.roblox&&u.toLowerCase()===PROF.roblox.toLowerCase()){pfConf=true;return}
+  pfLT=setTimeout(function(){
+    api("/api/roblox/user?username="+encodeURIComponent(u)).then(function(r){
+      if($("pf-user").value.trim()!==u)return;
+      if(r.ok)showPav(r.j);
+      else if(r.s===404)e.textContent="Joueur Roblox introuvable.";
+      else{pfConf=true;e.textContent="Vérification Roblox indisponible : le format du pseudo est valide."}
+    }).catch(function(){pfConf=true;e.textContent="Vérification Roblox indisponible : le format du pseudo est valide."});
+  },600);
+};
+$("pyes").onclick=function(){pfConf=true;$("pavb").hidden=true;$("pst").textContent="✓ Avatar confirmé : c’est bien votre compte."};
+$("pno").onclick=function(){pfConf=false;$("pf-user").value="";$("pavc").hidden=true;$("pf-user").focus()};
+$("pf-save").onclick=function(){
+  var name=$("pf-name").value.trim(),u=$("pf-user").value.trim(),e=$("pf-err"),b=this;
+  if(u&&!okUser(u)){e.textContent="Pseudo Roblox invalide.";return}
+  if(u&&!pfConf){e.textContent="Confirmez l’avatar avec « C’est bien moi ».";return}
+  e.textContent="";b.disabled=true;
+  var done=function(ok){
+    b.disabled=false;
+    if(!ok){e.textContent="Enregistrement impossible. Réessayez.";return}
+    if(u.toLowerCase()!==(PROF.roblox||"").toLowerCase())PROF.avatar=null;
+    PROF.name=name;PROF.roblox=u;$("pavc").hidden=true;$("pf-ok").textContent="✓ Profil enregistré";
+    paintProfile();fetchAvatar();prefillOrder();
+  };
+  if(SB&&SESS){SB.from("profiles").update({display_name:name||null,roblox_username:u||null}).eq("id",SESS.id).then(function(r){done(!r.error)})}
+  else{
+    var c=getAcct(),cr=PROF.created||new Date().toISOString();
+    try{localStorage.setItem("shade_profile",JSON.stringify({c:c?c.c:"",name:name,roblox:u,created:cr}));PROF.created=cr;done(true)}catch(x){done(false)}
+  }
+};
+/* accueil : recherche et accès rapides */
+function toShop(){var el=$("shop");if(el)el.scrollIntoView({behavior:"smooth",block:"start"})}
+function homeSearch(){
+  var v=$("hq").value.trim();if(!v)return;
+  var m=v.match(/\d[\d\s]*/),n=m?parseInt(m[0].replace(/\s/g,""),10):NaN;
+  $("q").value="";
+  if(/robux/i.test(v)||(/^\d[\d\s]*$/.test(v)&&n>=10)){setCat("robux");if(n>=10)setQty(n)}
+  else{part="fruits";setCat("fruits");$("q").value=v;renderGrid()}
+  toShop();
+}
+$("hgo").onclick=homeSearch;
+$("hq").onkeydown=function(e){if(e.key==="Enter")homeSearch()};
+$("h-robux").onclick=function(){setCat("robux");toShop()};
+$("h-fruits").onclick=function(){part="fruits";setCat("fruits");toShop()};
+$("h-track").onclick=function(){location.hash="#suivi"};
+renderGrid();renderCart();renderAcct();loadProfile();route();
 </script>
 </body>
 </html>
